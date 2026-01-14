@@ -1,2 +1,4 @@
 - Configurar ambiente
 - Criar estrutura do projeto
+- Criar nova Branch
+- Incluir novas tarefas
